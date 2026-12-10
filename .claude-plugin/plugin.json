@@ -1,0 +1,14 @@
+{
+  "name": "agent-handoff",
+  "version": "1.0.0",
+  "description": "Type /handoff to snapshot your coding session into a structured HANDOFF.md with a ready-to-paste resume prompt, then continue in a fresh context window or another AI editor.",
+  "author": {
+    "name": "Connor Doerr",
+    "url": "https://github.com/CocoThePirate"
+  },
+  "homepage": "https://github.com/CocoThePirate/agent-handoff",
+  "repository": "https://github.com/CocoThePirate/agent-handoff",
+  "license": "MIT",
+  "keywords": ["handoff", "context", "session", "resume", "productivity", "claude-code", "skills"],
+  "commands": ["./.claude/commands/handoff.md"]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "agent-handoff",
+  "owner": {
+    "name": "Connor Doerr",
+    "url": "https://github.com/CocoThePirate"
+  },
+  "metadata": {
+    "description": "Session handoff tooling for AI coding agents."
+  },
+  "plugins": [
+    {
+      "name": "agent-handoff",
+      "source": "./",
+      "description": "Type /handoff to snapshot your coding session into HANDOFF.md and resume anywhere.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["handoff", "context", "session", "resume"]
+    }
+  ]
+}

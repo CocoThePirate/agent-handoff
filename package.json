@@ -1,0 +1,30 @@
+{
+  "name": "agent-handoff",
+  "version": "1.0.0",
+  "description": "Snapshot your AI coding session into a structured HANDOFF.md and resume it in a fresh context window or another AI editor.",
+  "license": "MIT",
+  "author": "Connor Doerr",
+  "homepage": "https://github.com/CocoThePirate/agent-handoff#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CocoThePirate/agent-handoff.git"
+  },
+  "bugs": "https://github.com/CocoThePirate/agent-handoff/issues",
+  "keywords": ["claude-code", "cursor", "windsurf", "copilot", "agent-skills", "handoff", "context-window", "developer-tools"],
+  "bin": {
+    "agent-handoff": "scripts/gather-context.js"
+  },
+  "files": [
+    "scripts/",
+    "SKILL.md",
+    ".claude/commands/handoff.md",
+    ".claude-plugin/"
+  ],
+  "scripts": {
+    "test": "node --test test/gather-context.test.js",
+    "context": "node scripts/gather-context.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

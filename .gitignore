@@ -1,0 +1,24 @@
+# agent-handoff archives (created by `/handoff --archive`)
+.handoff-history/
+
+# Dependencies & build output
+node_modules/
+dist/
+coverage/
+
+# Logs & OS / editor noise
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Personal Claude Code settings
+.claude/settings.local.json
