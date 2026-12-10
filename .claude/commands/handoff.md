@@ -14,15 +14,17 @@ Arguments: `$ARGUMENTS`
 
 ## Step 1 — Gather live repo facts
 
-Run the context script **from the project root**. Use the first path that exists:
+Run the context script **from the project root**. Find it with one quick lookup (e.g. Glob or `ls`) and use the first location that exists, where `~` is the user's home directory:
 
-1. `${CLAUDE_PLUGIN_ROOT}/scripts/gather-context.js` — installed as a Claude Code plugin
-2. `~/.claude/skills/agent-handoff/scripts/gather-context.js` — installed as a skill
-3. `scripts/gather-context.js` — only if the current repo *is* agent-handoff
-4. Otherwise search `~/.claude/plugins/` for `agent-handoff/scripts/gather-context.js`
+1. `~/.claude/plugins/cache/*/agent-handoff/*/scripts/gather-context.js` — installed as a Claude Code plugin (if several versions match, use the highest)
+2. `~/.claude/plugins/marketplaces/agent-handoff/scripts/gather-context.js` — plugin marketplace checkout
+3. `~/.claude/skills/agent-handoff/scripts/gather-context.js` — installed as a skill
+4. `scripts/gather-context.js` — only if the current repo *is* agent-handoff
+
+Pass the script an **absolute** path — expand `~` yourself, because some shells (e.g. Windows PowerShell) do not:
 
 ```bash
-node "<path-to>/gather-context.js"            # add --archive if requested
+node "/absolute/path/to/gather-context.js"            # add --archive if requested
 ```
 
 If Node or the script is unavailable, collect the same facts directly and keep going — never stop at this step:

@@ -24,7 +24,7 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 const HANDOFF_FILE = 'HANDOFF.md';
 const HISTORY_DIR = '.handoff-history';
 const DEFAULT_MAX_FILES = 10;

@@ -1,6 +1,6 @@
 {
   "name": "agent-handoff",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Snapshot your AI coding session into a structured HANDOFF.md and resume it in a fresh context window or another AI editor.",
   "license": "MIT",
   "author": "Connor Doerr",

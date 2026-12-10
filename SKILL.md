@@ -5,7 +5,7 @@ license: MIT
 compatibility: Works in any agent that can run shell commands and write files. The optional context script needs Node.js 18+ and git; without them the agent gathers the same facts with plain git commands.
 metadata:
   author: Connor Doerr
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # agent-handoff
@@ -25,6 +25,9 @@ From the project root, run the context script that ships with this skill (it liv
 node <this-skill-directory>/scripts/gather-context.js            # add --archive if requested
 node <this-skill-directory>/scripts/gather-context.js --json     # machine-readable variant
 ```
+
+If you don't know this skill's directory, use the first of these that exists (`~` is the user's home directory; pass `node` an absolute path):
+`~/.claude/plugins/cache/*/agent-handoff/*/scripts/gather-context.js` (highest version), `~/.claude/plugins/marketplaces/agent-handoff/scripts/gather-context.js`, `~/.claude/skills/agent-handoff/scripts/gather-context.js`.
 
 It prints the branch, last 5 commits, `git status --short`, `git diff --stat`, recently modified files, the detected stack and scripts, and any previous handoff. It never crashes; problems appear under **Warnings**.
 

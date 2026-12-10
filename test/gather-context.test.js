@@ -544,6 +544,17 @@ describe('repository packaging', () => {
     }
   });
 
+  test('command locates the script without ${CLAUDE_PLUGIN_ROOT}', () => {
+    // Claude Code does not substitute ${CLAUDE_PLUGIN_ROOT} inside command
+    // markdown, so the agent must be pointed at real install locations.
+    for (const file of ['.claude/commands/handoff.md', 'SKILL.md']) {
+      const text = read(file);
+      assert.ok(!text.includes('CLAUDE_PLUGIN_ROOT'), `${file} still relies on CLAUDE_PLUGIN_ROOT`);
+      assert.ok(text.includes('~/.claude/plugins/cache/*/agent-handoff/*/scripts/gather-context.js'), `${file} lacks the plugin cache path`);
+      assert.ok(text.includes('~/.claude/skills/agent-handoff/scripts/gather-context.js'), `${file} lacks the skill path`);
+    }
+  });
+
   test('plugin metadata is valid and points at real files', () => {
     const plugin = JSON.parse(read('.claude-plugin/plugin.json'));
     const market = JSON.parse(read('.claude-plugin/marketplace.json'));

@@ -1,6 +1,6 @@
 {
   "name": "agent-handoff",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Type /handoff to snapshot your coding session into a structured HANDOFF.md with a ready-to-paste resume prompt, then continue in a fresh context window or another AI editor.",
   "author": {
     "name": "Connor Doerr",

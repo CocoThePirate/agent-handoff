@@ -205,7 +205,7 @@ It reports:
 - `scripts/gather-context.js` — 1m ago
 
 ## Project stack
-- **node** (`package.json`) — agent-handoff@1.0.0 — npm
+- **node** (`package.json`) — agent-handoff@1.0.1 — npm
   - Scripts:
     - `test`: `node --test test/gather-context.test.js`
 
@@ -227,7 +227,7 @@ agent-handoff/
 │   └── marketplace.json          # lets `/plugin marketplace add` install it
 ├── SKILL.md                      # open Agent Skills entry point (any editor)
 ├── scripts/gather-context.js     # zero-dependency context collector
-├── test/gather-context.test.js   # node:test suite (41 tests)
+├── test/gather-context.test.js   # node:test suite (42 tests)
 ├── examples/HANDOFF.example.md   # a complete generated handoff
 └── .github/workflows/test.yml    # CI: Node 18–24 on Linux, macOS, Windows
 ```
